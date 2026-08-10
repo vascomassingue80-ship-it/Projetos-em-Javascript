@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pratica</title>
+    <style>
+        body{
+            text-align: center
+        }
+        
+    </style>
+</head>
+<body onmousedoup="alert('clicou na tela')">
+    <h1>Pratica</h1><br><br>
+    <p id="texto"></p>
+    <select onchange="mudou()" value="1">
+        <option value="1">valor1</option>
+        <option value="2">valor2</option>
+        <option value="3">valor3</option>
+        <option value="4">valor4</option>
+    </select>
+    
+    <p>
+        <script>
+            document.write("Vasco Massingue");
+        </script>
+    </p>
+    <button onclick="alertaHello">Clique aqui</button>
+    <div id="teste"onmouseout="viraPreto()" onmouseover="viraVermelho()" style="width: 80%; height: 200px; background:black; margin: auto auto;"></div>
+    <table id="tabela"></table><br><br><br>
+    <input onkeypress="teclaPressionada()" onblur="eventoCor()" onfocus="limpaTexto()" id="campoTexto" style="padding: 80px; font-size: 40px;" type="text" placeholder="Digite algo" value="vai catar coquinho">
+    <script src="pratica.js"></script>
+    <button onclick="eventoCor()">Vai ai</button>
+</body>
+</html>
